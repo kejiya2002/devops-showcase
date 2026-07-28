@@ -71,3 +71,4 @@ pytest -v
 - **Containerization**: Docker
 - **CI/CD**: GitHub Actions
 - **Registry**: GitHub Container Registry (GHCR)
+# devops-showcase
